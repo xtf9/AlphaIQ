@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALPHA</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+.background{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top,#b8860b 0%,#000 60%);
+opacity:0.4;
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:40px 20px;
+}
+
+.logo{
+font-size:90px;
+font-weight:bold;
+color:#ffd700;
+text-shadow:
+0 0 10px #ffd700,
+0 0 20px #ffd700,
+0 0 40px #ffae00;
+animation:glow 2s infinite alternate;
+}
+
+.subtitle{
+margin-top:10px;
+font-size:22px;
+color:#ddd;
+}
+
+.socials{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.socials span{
+background:#111;
+padding:10px 18px;
+border-radius:10px;
+border:1px solid #ffd700;
+color:#ffd700;
+}
+
+.hero{
+text-align:center;
+padding:40px 20px;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+color:#ccc;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.subjects{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:rgba(255,215,0,0.06);
+border:1px solid #ffd700;
+padding:30px;
+border-radius:20px;
+transition:0.3s;
+backdrop-filter:blur(6px);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #ffd700;
+}
+
+.card h3{
+font-size:28px;
+margin-bottom:10px;
+color:#ffd700;
+}
+
+.exam-box{
+width:90%;
+max-width:800px;
+margin:30px auto;
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+border:1px solid #ffd700;
+}
+
+.exam-box h2{
+text-align:center;
+margin-bottom:20px;
+font-size:35px;
+}
+
+select,button{
+width:100%;
+padding:16px;
+margin-top:15px;
+border:none;
+border-radius:12px;
+font-size:17px;
+}
+
+select{
+background:#111;
+color:white;
+}
+
+button{
+background:#ffd700;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+box-shadow:0 0 20px #ffd700;
+}
+
+#questions{
+margin-top:30px;
+}
+
+.question{
+background:#111;
+padding:15px;
+margin-bottom:15px;
+border-radius:12px;
+border-right:4px solid #ffd700;
+}
+
+.ai-box{
+margin-top:25px;
+padding:20px;
+border-radius:15px;
+background:rgba(255,215,0,0.08);
+border:1px solid #ffd700;
+line-height:2;
+color:#ffd700;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#888;
+}
+
+.fire{
+position:fixed;
+width:200px;
+height:200px;
+background:radial-gradient(circle,#ffae00 0%,transparent 70%);
+filter:blur(50px);
+opacity:0.2;
+animation:move 6s infinite alternate;
+}
+
+.fire1{
+top:0;
+right:0;
+}
+
+.fire2{
+bottom:0;
+left:0;
+}
+
+@keyframes glow{
+from{
+text-shadow:
+0 0 10px #ffd700,
+0 0 20px #ffd700;
+}
+to{
+text-shadow:
+0 0 20px #ffd700,
+0 0 40px #ffae00,
+0 0 60px #ffae00;
+}
+}
+
+@keyframes move{
+from{
+transform:translateY(0px);
+}
+to{
+transform:translateY(40px);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="fire fire1"></div>
+<div class="fire fire2"></div>
+
+<header>
+
+<div class="logo">ALPHA</div>
+
+<p class="subtitle">
+منصة السادس الإعدادي الذكية
+</p>
+
+<div class="socials">
+<span>Instagram: xtf9</span>
+<span>Telegram: xtff9</span>
+</div>
+
+</header>
+
+<section class="hero">
+
+<h2>
+اختبارات ذكية تتغير بكل محاولة
+</h2>
+
+<p>
+اختر المادة والفصل ومستوى الصعوبة وخلي الذكاء الاصطناعي يولدلك اختبار مختلف كل مرة حتى تتطور بشكل حقيقي.
+</p>
+
+</section>
+
+<section class="subjects">
+
+<div class="card">
+<h3>الرياضيات</h3>
+<p>6 فصول</p>
+</div>
+
+<div class="card">
+<h3>الفيزياء</h3>
+<p>9 فصول</p>
+</div>
+
+<div class="card">
+<h3>الكيمياء</h3>
+<p>8 فصول</p>
+</div>
+
+<div class="card">
+<h3>الأحياء</h3>
+<p>5 فصول</p>
+</div>
+
+<div class="card">
+<h3>الإنكليزي</h3>
+<p>8 وحدات</p>
+</div>
+
+<div class="card">
+<h3>الإسلامية</h3>
+<p>5 وحدات</p>
+</div>
+
+</section>
+
+<section class="exam-box">
+
+<h2>ابدأ اختبارك</h2>
+
+<select id="subject">
+
+<option>اختر المادة</option>
+
+<option>الرياضيات</option>
+<option>الفيزياء</option>
+<option>الكيمياء</option>
+<option>الأحياء</option>
+<option>الإنكليزي</option>
+<option>الإسلامية</option>
+
+</select>
+
+<select id="difficulty">
+
+<option>اختر مستوى الصعوبة</option>
+
+<option>أسئلة سهلة / مكررة</option>
+<option>أسئلة متوسطة / وزارية</option>
+<option>أسئلة صعبة</option>
+
+</select>
+
+<button onclick="generateExam()">
+إنشاء اختبار ذكي
+</button>
+
+<div id="questions"></div>
+
+</section>
+
+<footer>
+
+ALPHA © 2026
+
+</footer>
+
+<script>
+
+const data = {
+
+"الرياضيات":[
+"احسب مشتقة x²",
+"احسب تكامل 2x",
+"حل المعادلة x+5=10",
+"ما قانون المساحة؟",
+"ما قيمة جا 90؟",
+"ما هو قانون فيثاغورس؟"
+],
+
+"الفيزياء":[
+"اذكر قانون أوم",
+"ما وحدة قياس القوة؟",
+"عرف التسارع",
+"احسب السرعة",
+"ما الفرق بين الكتلة والوزن؟",
+"اذكر قانون نيوتن الثاني"
+],
+
+"الكيمياء":[
+"ما رمز الصوديوم؟",
+"ما العدد الذري للأوكسجين؟",
+"عرف الرابطة الأيونية",
+"ما هو الحمض؟",
+"اذكر عناصر الجدول الدوري",
+"ما الفرق بين العنصر والمركب؟"
+],
+
+"الأحياء":[
+"ما وظيفة القلب؟",
+"عرف DNA",
+"اذكر أنواع الخلايا",
+"ما وظيفة الرئة؟",
+"ما هو الجهاز العصبي؟",
+"عرف الانقسام الخلوي"
+],
+
+"الإنكليزي":[
+"What is the past tense of go?",
+"Translate: المدرسة",
+"Choose the correct grammar",
+"What is a noun?",
+"Complete the sentence",
+"Write a short paragraph"
+],
+
+"الإسلامية":[
+"كم عدد أركان الإسلام؟",
+"ما معنى الصدق؟",
+"اذكر سورة مكية",
+"ما هو الصيام؟",
+"عرف الزكاة",
+"ما معنى الإخلاص؟"
+]
+
+};
+
+function shuffle(array){
+
+return array.sort(() => Math.random() - 0.5);
+
+}
+
+function generateExam(){
+
+const subject =
+document.getElementById("subject").value;
+
+const difficulty =
+document.getElementById("difficulty").value;
+
+const output =
+document.getElementById("questions");
+
+if(!data[subject]){
+
+output.innerHTML =
+"<p>اختر المادة أولاً</p>";
+
+return;
+
+}
+
+const questions =
+shuffle([...data[subject]]).slice(0,5);
+
+let aiMessage = "";
+
+if(difficulty.includes("سهلة")){
+
+aiMessage =
+"🔥 بداية قوية بطل، استمر حتى ترفع مستواك.";
+
+}
+
+else if(difficulty.includes("متوسطة")){
+
+aiMessage =
+"⚡ مستواك دا يتحسن، شد حيلك بالوزاريات.";
+
+}
+
+else{
+
+aiMessage =
+"👑 واضح تريد تتحدى نفسك، استمر وحترف.";
+
+}
+
+output.innerHTML = `
+
+<h3 style="margin-bottom:20px;color:#ffd700;">
+${subject}
+</h3>
+
+<p style="margin-bottom:20px;">
+${difficulty}
+</p>
+
+${questions.map((q,i)=>`
+
+<div class="question">
+
+${i+1} - ${q}
+
+</div>
+
+`).join("")}
+
+<div class="ai-box">
+
+${aiMessage}
+
+<br><br>
+
+🤖 الذكاء الاصطناعي حلل مستواك ويكلك:
+أعد الاختبار حتى تتولد أسئلة جديدة.
+
+</div>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>
